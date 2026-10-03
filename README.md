@@ -1,18 +1,14 @@
-### Hi there 👋
+# yattn
 
-<!--
-**yattn/yattn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Embedded software engineer who likes small, understandable tools.
 
-Here are some ideas to get you started:
+- C / Rust / Vim9 script
+- Embedded systems and low-level software
+- Linux / Wayland
+- Minimal dependencies, explicit behavior, reproducible setups
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra)](https://github.com/anuraghazra/github-readme-stats)
+- [tiny-fuzzy-finder](https://github.com/yattn/tiny-fuzzy-finder) — minimal dependency-free fuzzy finder for Vim 9
+- [tiny-popup-filer](https://github.com/yattn/tiny-popup-filer) — small popup file browser for Vim 9
+- [vipane12](https://github.com/yattn/vipane12) — 12-pane file manager for Windows built with the inbox C# compiler
